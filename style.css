@@ -1,0 +1,265 @@
+:root {
+    --dark-bg: #09090e; 
+    --card-bg: #12111f; 
+    --accent-color: #8a2be2; 
+    --neon-pink: #ff007f; 
+    --text-muted: #a09cb0; 
+    --success-green: #39ff14; 
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--dark-bg);
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* Premium Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--dark-bg);
+}
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(var(--accent-color), var(--neon-pink));
+    border-radius: 10px;
+}
+
+/* Floating Animation for Images / Elements */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Glow Pulse Animation */
+@keyframes pulseGlow {
+    0% { box-shadow: 0 0 15px rgba(138, 43, 226, 0.4); }
+    50% { box-shadow: 0 0 30px rgba(255, 0, 127, 0.6); }
+    100% { box-shadow: 0 0 15px rgba(138, 43, 226, 0.4); }
+}
+
+/* Navbar Tuning */
+.navbar {
+    background-color: rgba(9, 9, 14, 0.85) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+.nav-link {
+    transition: color 0.3s ease;
+}
+.nav-link:hover {
+    color: var(--neon-pink) !important;
+}
+
+/* Hero Section Gradients */
+.hero-section {
+    background: radial-gradient(circle at top right, rgba(138, 43, 226, 0.2), transparent), 
+                radial-gradient(circle at bottom left, rgba(255, 0, 127, 0.15), transparent);
+    padding: 160px 0 120px 0;
+}
+
+.subtitle-text {
+    color: var(--neon-pink); 
+    letter-spacing: 3px;
+    font-size: 0.9rem;
+}
+
+.desc-text {
+    color: var(--text-muted); 
+    font-size: 1.1rem;
+}
+
+/* Profile Image Floating Effect */
+.profile-img-container {
+    animation: float 4s ease-in-out infinite;
+}
+.profile-img {
+    border: 4px solid rgba(138, 43, 226, 0.3) !important;
+    max-width: 320px;
+    width: 100%;
+    height: auto;
+    animation: pulseGlow 3s infinite;
+}
+
+.glow-text {
+    text-shadow: 0 0 20px rgba(255, 0, 127, 0.6);
+    color: var(--neon-pink);
+}
+
+/* Buttons Transformation */
+.btn-premium {
+    background: linear-gradient(45deg, var(--accent-color), var(--neon-pink));
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 15px rgba(138, 43, 226, 0.4);
+}
+.btn-premium:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 8px 25px rgba(255, 0, 127, 0.6);
+    color: #fff;
+}
+
+.btn-outline-premium {
+    border: 2px solid var(--accent-color);
+    color: #fff;
+    font-weight: 600;
+    transition: all 0.4s ease;
+}
+.btn-outline-premium:hover {
+    background: linear-gradient(45deg, var(--accent-color), transparent);
+    border-color: var(--neon-pink);
+    color: #fff;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(138, 43, 226, 0.3);
+}
+
+/* Sections Styling */
+.bg-skills {
+    background-color: #06060a;
+}
+.line {
+    height: 3px;
+    width: 60px;
+    background: linear-gradient(90deg, var(--accent-color), var(--neon-pink));
+    margin: 15px auto 0 auto;
+    border-radius: 20px;
+}
+
+/* Skill Cards Zoom & Glow */
+.skill-card {
+    background-color: var(--card-bg);
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    border-radius: 16px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.skill-card:hover {
+    transform: translateY(-8px) scale(1.05);
+    border-color: var(--neon-pink);
+    box-shadow: 0 10px 20px rgba(255, 0, 127, 0.25);
+}
+.skill-icon {
+    font-size: 3.5rem;
+    transition: transform 0.4s ease;
+}
+.skill-card:hover .skill-icon {
+    transform: rotate(360deg) scale(1.1);
+}
+
+/* Premium Project/Service Cards Layout */
+.premium-card {
+    background-color: var(--card-bg);
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    border-radius: 16px;
+    transition: all 0.4s ease;
+    overflow: hidden;
+    animation: pulseGlow 3s infinite;
+}
+.premium-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--accent-color);
+    box-shadow: 0 12px 30px rgba(138, 43, 226, 0.25);
+}
+
+.img-wrap {
+    overflow: hidden;
+    height: 50vh;
+    object-fit: cover;
+}
+.card-img-top {
+    transition: transform 0.5s ease;
+}
+.premium-card:hover .card-img-top {
+    transform: scale(1.08);
+}
+
+/* Status Badge */
+.bg-status {
+    background-color: rgba(57, 255, 20, 0.1) !important;
+    color: var(--success-green);
+    border: 1px solid rgba(57, 255, 20, 0.2);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+.text-accent {
+    color: var(--accent-color);
+}
+.muted-para {
+    color: var(--text-muted);
+}
+
+/* Icon Box Animation */
+.icon-box {
+    width: 70px;
+    height: 70px;
+    background: rgba(138, 43, 226, 0.1);
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-color);
+    margin: 0 auto 20px auto;
+    font-size: 28px;
+    transition: all 0.4s ease;
+}
+.premium-card:hover .icon-box {
+    background: linear-gradient(45deg, var(--accent-color), var(--neon-pink));
+    color: #fff;
+    transform: scale(1.1);
+    box-shadow: 0 4px 15px rgba(255, 0, 127, 0.4);
+}
+
+/* Contact Inputs Glow */
+.form-control {
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: #fff;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+.form-control:focus {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    border-color: var(--neon-pink);
+    box-shadow: 0 0 12px rgba(255, 0, 127, 0.3);
+}
+
+/* Footer Section */
+.footer-section {
+    background-color: #050508;
+    border-top: 1px solid rgba(255, 255, 255, 0.03);
+}
+.text-muted-footer {
+    color: var(--text-muted);
+}
+.footer-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: all 0.3s;
+}
+.footer-links a:hover {
+    color: var(--neon-pink);
+    padding-left: 5px;
+}
+.social-icon-box {
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.03);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.social-icon-box:hover {
+    background: linear-gradient(45deg, var(--accent-color), var(--neon-pink));
+    transform: translateY(-3px);
+    color: #fff;
+}
